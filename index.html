@@ -2,7 +2,7 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Chatthada Sainoi, Software Developer. Portfolio for the IT Trainee co-op at Cube SoftTech: AECverse, Pharmacy Stock Ledger, RideCare, Mission Life and more.">
+<meta name="description" content="Chatthada Sainoi, Software Developer. Portfolio: AECverse, Pharmacy Stock Ledger, RideCare, Mission Life and more.">
 <meta property="og:title" content="Chatthada Sainoi | Software Developer Portfolio">
 <meta property="og:description" content="Backend-first developer from SUT. Projects, demos and contact.">
 <meta property="og:type" content="website">
@@ -12,13 +12,12 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://chatthadasainoi-cmyk.github.io/portfolio/og.jpg">
-<link rel="icon" href="img/cube-icon.png">
 <title>Chatthada Sainoi Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,700;1,800&family=Barlow:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;500&family=JetBrains+Mono:wght@500&display=swap">
 <style>
-/* Layout: a launch-menu of photo tiles on a flat stage. One accent (Cube-style red) on graphite; every tile reacts to the pointer on its own. */
+/* Layout: a launch-menu of photo tiles on a flat stage. One red accent on graphite; every tile reacts to the pointer on its own. */
 :root{
   --stage:#0E0C0D;      /* page */
   --panel:#171415;      /* tiles without photos, drawer */
@@ -155,20 +154,6 @@ html.calm .grid .tile,html.calm .grid .tile .scan{animation:none!important}
 html.calm #toast{transition:opacity .2s}
 html.calm .grid.puzzle .tile{animation:none!important}html.calm .grid.puzzle::after{display:none}
 
-/* 3D Cube SoftTech logo in the header */
-.c3d{width:40px;height:44px;padding:0;border:0;background:none;cursor:pointer;perspective:240px;flex:none;position:relative}
-.c3d:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.c3-in{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(var(--rx,8deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.c3d.auto .c3-in{animation:c3sway 7s ease-in-out infinite alternate}
-@keyframes c3sway{0%{transform:rotateX(10deg) rotateY(-34deg)}50%{transform:rotateX(-4deg) rotateY(6deg)}100%{transform:rotateX(12deg) rotateY(38deg)}}
-.c3p{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.34,1.56,.64,1)}
-.c3p svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.c3d.split .c3p.a{transform:translate3d(-7px,-2px,10px) rotateY(-18deg) rotateZ(-6deg)}
-.c3d.split .c3p.b{transform:translate3d(6px,-7px,6px) rotateX(16deg) rotateZ(5deg)}
-.c3d.split .c3p.c{transform:translate3d(5px,7px,14px) rotateX(-14deg) rotateY(12deg)}
-.c3d::after{content:"";position:absolute;left:10%;right:10%;bottom:-4px;height:6px;border-radius:50%;background:radial-gradient(closest-side,rgba(227,23,62,.45),transparent);filter:blur(2px)}
-html.calm .c3d.auto .c3-in{animation:none}
-@media (max-width:760px){.c3d{width:32px;height:36px}}
 /* intro: fly through a tunnel into the portfolio */
 #intro{position:fixed;inset:0;z-index:100;background:#050304;overflow:hidden;cursor:pointer;transition:opacity 1s ease}
 html.intro-on .app{opacity:0}.app{transition:opacity 1.2s ease .1s}
@@ -395,7 +380,7 @@ p.demo-note{font-size:13px!important;color:var(--dim)!important;margin:20px 0 -4
 <div class="glow" aria-hidden="true"></div>
 <div id="intro" aria-hidden="true">
   <canvas id="icGL"></canvas>
-  <div class="ic-tag"><span>Entering the portfolio of</span><b>Chatthada Sainoi</b><em>Software Developer · Applying to Cube SoftTech</em></div>
+  <div class="ic-tag"><span>Entering the portfolio of</span><b>Chatthada Sainoi</b><em>Software Developer · Open to co-op, Term 3/2569</em></div>
   <div class="ic-skip">Click or press any key to skip</div>
 </div>
 <script>
@@ -452,8 +437,8 @@ p.demo-note{font-size:13px!important;color:var(--dim)!important;margin:20px 0 -4
 
 <div class="app">
   <header class="top">
-    <div class="brand"><div class="target"><button class="c3d" id="c3d" type="button" aria-label="Cube SoftTech logo in 3D. Click to split it apart"><span class="c3-in" id="c3in"></span></button><span><small>Applying to</small>Cube SoftTech</span></div><b>Chatthada Sainoi</b><span>ชาติธาดา สายน้อย</span></div>
-    <div class="status"><span class="dot"></span>Open to co-op · IT Trainee<a class="cv" id="cvBtn" href="https://chatthadasainoi-cmyk.github.io/portfolio/Resume-Chatthada-Sainoi.pdf" download="Resume-Chatthada-Sainoi.pdf" target="_blank" rel="noopener">Download CV ↓</a></div>
+    <div class="brand"><b>Chatthada Sainoi</b><span>ชาติธาดา สายน้อย</span></div>
+    <div class="status"><span class="dot"></span>Open to co-op · Term 3/2569<a class="cv" id="cvBtn" href="https://chatthadasainoi-cmyk.github.io/portfolio/Resume-Chatthada-Sainoi.pdf" download="Resume-Chatthada-Sainoi.pdf" target="_blank" rel="noopener">Download CV ↓</a></div>
   </header>
 
   <nav class="tabs-wrap" aria-label="Sections">
@@ -463,7 +448,7 @@ p.demo-note{font-size:13px!important;color:var(--dim)!important;margin:20px 0 -4
   </nav>
 
   <section class="sr" aria-label="Summary">
-    <h1>Chatthada Sainoi — Software Developer, applying for IT Trainee co-op</h1>
+    <h1>Chatthada Sainoi — Software Developer, open to co-op</h1>
     <p>Year 3 Digital Technology (Enterprise Software / Mobile Application), Suranaree University of Technology. GPAX 2.96, GPA 4.00 in the latest term, grade A in 8 of 10 project courses. Available full-time for co-op, Bangkok area.</p>
     <ul>
       <li>AECverse: multiplayer 3D biogas-plant safety training web app for Accepted Engineering &amp; Consultant. Role: Scrum Master and backend lead (Node.js, Express, Socket.IO, Supabase, Google OAuth, Email OTP, Vercel, Railway). Live demo aecverse.up.railway.app, code github.com/chatthadasainoi-cmyk/AECverse.</li>
@@ -506,7 +491,7 @@ const shots=(a,cl="")=>`<div class="shots ${cl}">${a.map(([n,c,w])=>`<figure cla
 const D={
  me:{hero:"me-suit-hero",k:"Profile",t:"Chatthada Sainoi",m:"ชาติธาดา สายน้อย · Year 3, Digital Technology (Enterprise Software / Mobile Application), Suranaree University of Technology",
   body:`<p>I design, build and improve software that people use in real work. Most of my work sits on the backend: Node.js services, REST APIs, real-time sync and databases, with React Native, Tailwind and plain JavaScript on the front.</p>
-  <p>I'm applying for a co-op placement as an IT Trainee in enterprise software for Term 3/2569.</p>
+  <p>I'm looking for a co-op placement as a software developer for Term 3/2569.</p>
   <h3>Education</h3>
   <ol class="tl">
     <li><span>2024 – now</span><b>Suranaree University of Technology</b><em>B.Sc. Digital Technology (Enterprise Software / Mobile Application), Institute of Digital Arts and Science · expected graduation April 2028</em><em><b>GPAX 2.96 · GPA 4.00 in the latest term (Term 1/2026)</b> · grade A in 8 of 10 project courses, including OOP &amp; Data Structures, Database, UI Development and BI &amp; Visualization</em></li>
@@ -630,7 +615,7 @@ const D={
 /* [id, col,row,cs,rs, class, img, pos, tag, kicker, heading, sub] */
 const TABS=[
  {name:"Home",tiles:[
-  ["me",1,1,2,2,"me big","portrait","50% 18%","","IT Trainee applicant","Chatthada<br>Sainoi",""],
+  ["me",1,1,2,2,"me big","portrait","50% 18%","","Software Developer","Chatthada<br>Sainoi",""],
   ["aec",3,1,1,2,"","aec-scene","45% 50%","","Project · 2025 – now","AECverse","Multiplayer metaverse for biogas safety training"],
   ["rx",4,1,1,1,"","rx-brand","50% 0%","In daily use","Project · solo","Pharmacy Stock Ledger",""],
   ["deck",4,2,1,1,"","depa-pitch","50% 40%","","depa · CTO","DeckVance",""],
@@ -653,7 +638,7 @@ const TABS=[
   ["hack",3,3,1,1,"","hack-stage","50% 40%","Top 10","Hackathon","RideCare",""],
   ["deck",4,3,1,1,"","depa-sign","50% 30%","","depa · CTO","DeckVance",""]]},
  {name:"Contact",tiles:[
-  ["contact",1,1,2,3,"big piece","","","Open to co-op","IT Trainee · Term 3/2569","Let's<br>build","Samut Prakan, Thailand · tap a card"],
+  ["contact",1,1,2,3,"big piece","","","Open to co-op","Co-op · Term 3/2569","Let's<br>build","Samut Prakan, Thailand · tap a card"],
   ["act:email",3,1,2,1,"wide piece red","","","","Email","chatthadasainoi@gmail.com","Click to copy"],
   ["act:phone",3,2,1,1,"piece","","","","Phone","095-319-4360","Click to copy"],
   ["act:github",4,2,1,1,"piece","","","","GitHub","chatthadasainoi-cmyk","Open profile ↗"],
@@ -808,20 +793,6 @@ document.fonts?.ready.then(movePill);
  new MutationObserver(()=>{document.querySelectorAll(".tile.me:not([data-cine])").forEach(t=>{t.dataset.cine=1;if(reduce||!t.querySelector(".vbg"))go(t);else if(!window.__introOn)setTimeout(()=>go(t),GO*1000+1500)})}).observe(document.body,{childList:true,subtree:true});
  window.__heroStart=start;
  document.querySelectorAll(".tile.me").forEach(t=>{t.dataset.cine=1;if(reduce)go(t);else if(!window.__introOn)setTimeout(()=>go(t),GO*1000+1500)});
-})();
-
-/* 3D Cube SoftTech logo: three extruded pieces traced from the logo */
-(()=>{const btn=document.getElementById("c3d"),host=document.getElementById("c3in");if(!btn)return;
- const P={a:[["#e8212a","43,59 2,84 76,123 114,98"],["#c11f27","2,84 2,241 74,279 76,123"]],
-          b:[["#e8212a","72,44 141,2 274,80 205,122"],["#7e1416","276,83 207,124 206,171 277,130"]],
-          c:[["#c11f27","102,213 100,295 141,317 141,234"],["#7e1416","278,157 142,234 142,319 280,242"]]};
- const L=11,dz=1,shade=(hex,k)=>{const n=parseInt(hex.slice(1),16),f=x=>Math.round(x*k);return`rgb(${f(n>>16)},${f(n>>8&255)},${f(n&255)})`};
- host.innerHTML=Object.entries(P).map(([id,faces])=>`<span class="c3p ${id}">${Array.from({length:L},(_,i)=>`<svg viewBox="-4 -4 292 331" style="transform:translateZ(${i*dz-(L-1)*dz/2}px)" aria-hidden="true">${faces.map(([c,pts])=>`<polygon points="${pts}" fill="${i===L-1?c:shade(c,.4+.035*i)}"/>`).join("")}</svg>`).join("")}</span>`).join("");
- btn.classList.add("auto");
- const fine=matchMedia("(hover:hover) and (pointer:fine)").matches;
- if(fine){btn.addEventListener("pointermove",e=>{const b=btn.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;btn.classList.remove("auto");host.style.setProperty("--ry",(x*80).toFixed(1)+"deg");host.style.setProperty("--rx",(-y*60).toFixed(1)+"deg")});
-  btn.addEventListener("pointerleave",()=>{host.style.removeProperty("--ry");host.style.removeProperty("--rx");btn.classList.add("auto")})}
- let tm;btn.addEventListener("click",()=>{btn.classList.add("split");clearTimeout(tm);tm=setTimeout(()=>btn.classList.remove("split"),750)});
 })();
 
 /* first-visit guidance */
